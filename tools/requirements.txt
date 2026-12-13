@@ -1,0 +1,3 @@
+# Python packages for tools/deploy.sh, which copies the plugin to the panel.
+# The plugin itself uses only the Art Matrix firmware's built-in modules.
+mpremote
